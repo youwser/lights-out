@@ -6,9 +6,9 @@ A small Windows app that shuts your PC down after a set time, at an exact time, 
 
 ## Set up
 
-1. Download `LightsOut.exe` and `LightsOut.mcpb` from the latest release.
+1. Download [LightsOut.exe](download/LightsOut.exe) and [LightsOut.mcpb](download/LightsOut.mcpb): open each link and click the download button.
 2. Put `LightsOut.exe` anywhere you like and double-click it. The app isn't signed, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
-3. To let Claude shut the PC down, double-click `LightsOut.mcpb` and install it in the Claude desktop app. The **After Claude** tab then says "Connected".
+3. To let Claude shut the PC down, double-click `LightsOut.mcpb` and install it in the Claude desktop app. If that does not work, use **Install Extension** under Advanced settings on the Extensions page in Claude. The **After Claude** tab then says "Connected".
 
 ## Use
 
