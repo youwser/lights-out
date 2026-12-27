@@ -1,0 +1,20 @@
+{
+  "manifest_version": "0.2",
+  "name": "lights-out",
+  "display_name": "Lights Out",
+  "version": "1.2.0",
+  "description": "Lets Claude shut down this PC when it has finished a job.",
+  "author": { "name": "Lights Out" },
+  "icon": "icon.png",
+  "server": {
+    "type": "binary",
+    "entry_point": "server/LightsOut.exe",
+    "mcp_config": { "command": "${__dirname}/server/LightsOut.exe", "args": ["--mcp"], "env": {} }
+  },
+  "tools": [
+    { "name": "shut_down_when_done", "description": "Shut down this PC a few minutes from now, with a warning you can cancel" },
+    { "name": "shutdown_status", "description": "Check whether a shutdown is scheduled" },
+    { "name": "cancel_shutdown", "description": "Cancel a one-time shutdown" }
+  ],
+  "compatibility": { "platforms": ["win32"] }
+}
